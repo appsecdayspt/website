@@ -3635,6 +3635,7 @@ body.training-builder {
 }
 .talk-abstract-more[open] summary { margin-bottom: var(--spacing-sm); }
 
+.talk-actions { display: flex; flex-wrap: wrap; gap: var(--spacing-sm); align-self: flex-start; }
 .talk-watch { align-self: flex-start; gap: var(--spacing-sm); }
 .talk-watch svg { width: 18px; height: 18px; }
 
