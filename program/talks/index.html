@@ -73,7 +73,7 @@
                         <span class="talk-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
                     </a>
                     <div class="talk-body">
-                        <div class="talk-meta"><span class="talk-chip">09:30–10:20</span><span class="talk-chip">Main Track</span><span class="talk-chip" data-en="Intermediate" data-pt="Intermédio">Intermediate</span></div>
+                        <div class="talk-meta"><span class="talk-chip talk-chip-keynote">Keynote</span><span class="talk-chip">09:30–10:20</span><span class="talk-chip">Main Track</span><span class="talk-chip" data-en="Intermediate" data-pt="Intermédio">Intermediate</span></div>
                         <h3>It&#x27;s Never Been Easier to Write (In)Secure Software: Turning AI, the Fastest Coder, into the Safest</h3>
                         <div class="talk-speaker">
                             <img src="../../assets/talks/speaker-lukas-weichselbaum.jpg" alt="Lukas Weichselbaum" loading="lazy" width="56" height="56">
@@ -95,6 +95,37 @@
                         <div class="talk-actions">
                             <a href="https://www.youtube.com/watch?v=tunxYC8PBkk" target="_blank" rel="noopener" class="btn btn-primary talk-watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-en="Watch the talk" data-pt="Ver a talk">Watch the talk</span></a>
                             <a href="../../assets/slides/01-lukas-weichselbaum.pdf" target="_blank" rel="noopener" class="btn btn-outline talk-watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.5H8V12zm0 3h8v1.5H8V15z"/></svg><span data-en="Download slides" data-pt="Descarregar slides">Download slides</span></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="talk-card all" id="talk-overcoming-the-oversight-illusion-and-securing-the-sdlc-at-m">
+                    <a class="talk-video" href="https://www.youtube.com/watch?v=KZW6zJWOwrk" target="_blank" rel="noopener" aria-label="Watch Overcoming the Oversight Illusion and Securing the SDLC at Machine Speed on YouTube">
+                        <img src="../../assets/talks/video-KZW6zJWOwrk.jpg" alt="" loading="lazy" width="640" height="360">
+                        <span class="talk-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+                    </a>
+                    <div class="talk-body">
+                        <div class="talk-meta"><span class="talk-chip talk-chip-keynote">Keynote</span><span class="talk-chip">17:15–18:05</span><span class="talk-chip">Main Track</span><span class="talk-chip" data-en="All levels" data-pt="Todos os níveis">All levels</span></div>
+                        <h3>Overcoming the Oversight Illusion and Securing the SDLC at Machine Speed</h3>
+                        <div class="talk-speaker">
+                            <img src="../../assets/talks/speaker-petra-vukmirovic.jpg" alt="Petra Vukmirovic" loading="lazy" width="56" height="56">
+                            <div>
+                                <div class="talk-speaker-name">Petra Vukmirovic</div>
+                                <div class="talk-speaker-tagline">Head of Information Security at Numan and Fractional Head of Product at Devarmor</div>
+                            </div>
+                        </div>
+                        <div class="talk-abstract">
+                        <p>Human-in-the-loop is not a new idea. Traditional machine learning popularised the concept more than a decade ago. At the time it seemed like a pragmatic compromise between automation and accountability. Currently it is heavily emphasised as an important security control, due to the well established security implications of giving LLMs too much agency (LLM06:2025). But does it scale to the volumes generative AI is used nowadays, or does continuous granular oversight simply throttle the productivity (and increase the cost!) LLMs are meant to deliver?</p>
+                        <details class="talk-abstract-more">
+                            <summary data-en="Read full abstract" data-pt="Ler resumo completo">Read full abstract</summary>
+                            <p>There is also a question we should try to candidly answer. Is our oversight a genuine control, or a dopamine-driven ritual of approve-gate clicks dressed up as governance? If every nudge, every tool call, every code diff requires a human blessing, maybe we haven't supervised an agent but built ourselves an expensive autocomplete. Considering how expensive tokens are becoming these days, one might wonder if it’s all worth it in the end. So should we just hand agents full access and walk away?</p>
+                            <p>Neither extreme is defensible. The reality is that if the humans in the loop: the developers reviewing PRs and the security engineers doing manual code review or threat modelling are slowing the agents down, the work routes around us anyway. Already, thousands of lines of code are being approved with LGTM (approval with no real oversight), and features are shipping at a velocity neither side can keep. The value of the human is shifting, and we need to embrace that perhaps this value is not centred around approvals.</p>
+                            <p>The shift is from approver to author of intent. Rather than intersecting the loop, the human value lies in writing unambiguous, assumption-free structured instructions in plain English, stating context, constraints, and success criteria clearly enough that an agent (or a fleet) can act without hallucinating. Agents pull those instructions, turn them into code, guardrails, requirements, reviews, and iterate across the systems that are being built. The practitioner who masters this stops being the button-presser in the loop and becomes the manager of many agents with well-defined, high-level tasks, ready to efficiently burn through every token they've been allocated.</p>
+                            <p>The question isn't whether we keep humans in the loop. It's whether we're honest about what they're doing there and where they bring the most value. If we don't redesign controls for agents, we won't lose it dramatically: we'll lose it quietly, one LGTM at a time.</p>
+                        </details>
+                        </div>
+                        <div class="talk-actions">
+                            <a href="https://www.youtube.com/watch?v=KZW6zJWOwrk" target="_blank" rel="noopener" class="btn btn-primary talk-watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-en="Watch the talk" data-pt="Ver a talk">Watch the talk</span></a>
+                            <a href="../../assets/slides/15-petra-vukmirovic.pdf" target="_blank" rel="noopener" class="btn btn-outline talk-watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.5H8V12zm0 3h8v1.5H8V15z"/></svg><span data-en="Download slides" data-pt="Descarregar slides">Download slides</span></a>
                         </div>
                     </div>
                 </article>
@@ -463,37 +494,6 @@
                         <div class="talk-actions">
                             <a href="https://www.youtube.com/watch?v=BXuV-s8oSwg" target="_blank" rel="noopener" class="btn btn-primary talk-watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-en="Watch the talk" data-pt="Ver a talk">Watch the talk</span></a>
                             <a href="../../assets/slides/14-kush-pandya.pdf" target="_blank" rel="noopener" class="btn btn-outline talk-watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.5H8V12zm0 3h8v1.5H8V15z"/></svg><span data-en="Download slides" data-pt="Descarregar slides">Download slides</span></a>
-                        </div>
-                    </div>
-                </article>
-                <article class="talk-card all" id="talk-overcoming-the-oversight-illusion-and-securing-the-sdlc-at-m">
-                    <a class="talk-video" href="https://www.youtube.com/watch?v=KZW6zJWOwrk" target="_blank" rel="noopener" aria-label="Watch Overcoming the Oversight Illusion and Securing the SDLC at Machine Speed on YouTube">
-                        <img src="../../assets/talks/video-KZW6zJWOwrk.jpg" alt="" loading="lazy" width="640" height="360">
-                        <span class="talk-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-                    </a>
-                    <div class="talk-body">
-                        <div class="talk-meta"><span class="talk-chip talk-chip-keynote">Keynote</span><span class="talk-chip">17:15–18:05</span><span class="talk-chip">Main Track</span><span class="talk-chip" data-en="All levels" data-pt="Todos os níveis">All levels</span></div>
-                        <h3>Overcoming the Oversight Illusion and Securing the SDLC at Machine Speed</h3>
-                        <div class="talk-speaker">
-                            <img src="../../assets/talks/speaker-petra-vukmirovic.jpg" alt="Petra Vukmirovic" loading="lazy" width="56" height="56">
-                            <div>
-                                <div class="talk-speaker-name">Petra Vukmirovic</div>
-                                <div class="talk-speaker-tagline">Head of Information Security at Numan and Fractional Head of Product at Devarmor</div>
-                            </div>
-                        </div>
-                        <div class="talk-abstract">
-                        <p>Human-in-the-loop is not a new idea. Traditional machine learning popularised the concept more than a decade ago. At the time it seemed like a pragmatic compromise between automation and accountability. Currently it is heavily emphasised as an important security control, due to the well established security implications of giving LLMs too much agency (LLM06:2025). But does it scale to the volumes generative AI is used nowadays, or does continuous granular oversight simply throttle the productivity (and increase the cost!) LLMs are meant to deliver?</p>
-                        <details class="talk-abstract-more">
-                            <summary data-en="Read full abstract" data-pt="Ler resumo completo">Read full abstract</summary>
-                            <p>There is also a question we should try to candidly answer. Is our oversight a genuine control, or a dopamine-driven ritual of approve-gate clicks dressed up as governance? If every nudge, every tool call, every code diff requires a human blessing, maybe we haven't supervised an agent but built ourselves an expensive autocomplete. Considering how expensive tokens are becoming these days, one might wonder if it’s all worth it in the end. So should we just hand agents full access and walk away?</p>
-                            <p>Neither extreme is defensible. The reality is that if the humans in the loop: the developers reviewing PRs and the security engineers doing manual code review or threat modelling are slowing the agents down, the work routes around us anyway. Already, thousands of lines of code are being approved with LGTM (approval with no real oversight), and features are shipping at a velocity neither side can keep. The value of the human is shifting, and we need to embrace that perhaps this value is not centred around approvals.</p>
-                            <p>The shift is from approver to author of intent. Rather than intersecting the loop, the human value lies in writing unambiguous, assumption-free structured instructions in plain English, stating context, constraints, and success criteria clearly enough that an agent (or a fleet) can act without hallucinating. Agents pull those instructions, turn them into code, guardrails, requirements, reviews, and iterate across the systems that are being built. The practitioner who masters this stops being the button-presser in the loop and becomes the manager of many agents with well-defined, high-level tasks, ready to efficiently burn through every token they've been allocated.</p>
-                            <p>The question isn't whether we keep humans in the loop. It's whether we're honest about what they're doing there and where they bring the most value. If we don't redesign controls for agents, we won't lose it dramatically: we'll lose it quietly, one LGTM at a time.</p>
-                        </details>
-                        </div>
-                        <div class="talk-actions">
-                            <a href="https://www.youtube.com/watch?v=KZW6zJWOwrk" target="_blank" rel="noopener" class="btn btn-primary talk-watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-en="Watch the talk" data-pt="Ver a talk">Watch the talk</span></a>
-                            <a href="../../assets/slides/15-petra-vukmirovic.pdf" target="_blank" rel="noopener" class="btn btn-outline talk-watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 2h9l5 5v15H6V2zm8 1.5V8h4.5L14 3.5zM8 12h8v1.5H8V12zm0 3h8v1.5H8V15z"/></svg><span data-en="Download slides" data-pt="Descarregar slides">Download slides</span></a>
                         </div>
                     </div>
                 </article>
